@@ -1,8 +1,8 @@
 export default function Header() {
   return (
-    <header>
-      <h1>OmniStore</h1>
-      <div>🛒 0</div>
+    <header className="header">
+      <h1 className="brand">OmniStore</h1>
+      <div className="cart">🛒 Cart (0)</div>
     </header>
   );
 }
