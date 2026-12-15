@@ -7,4 +7,5 @@ export const products = [
   { id: 6, title: "Mechanical Keyboard", price: 4500, category: "Peripherals", image: "https://picsum.photos/seed/6/300/200" },
   { id: 7, title: "Webcam HD", price: 2799, category: "Peripherals", image: "https://picsum.photos/seed/7/300/200" },
   { id: 8, title: "Phone Stand", price: 499, category: "Accessories", image: "https://picsum.photos/seed/8/300/200" },
+    { id: 9, title: "Desk Lamp", price: 1599, category: "Lighting", image: "https://picsum.photos/seed/9/300/200" },
 ];
