@@ -1,17 +1,13 @@
-# React + Vite
+# OmniStore
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small store home page built with React and Vite.
 
-Currently, two official plugins are available:
+## Features
+- Header with store name and cart count
+- Product grid built from reusable components
+- Product data stored in `src/data/products.js`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-"# OMNISTORE" 
+## Run it locally
+1. `npm install`
+2. `npm run dev`
+3. Open http://localhost:5173/
